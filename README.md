@@ -39,7 +39,8 @@ Changes save automatically in that browser. The editor has a short how-to on its
 Both files contain **every play in your list**, so check the list first.
 
 1. **Export** downloads `playbook.json`. Rename it to `playbook_TEAM.json`.
-2. **🔗 Share link → Whole playbook, one short link → Save website file** downloads `index.html`.
+2. **🔗 Share link → Whole playbook, one short link → Save website file** lists the plays that
+   will go online. If the list is right, press OK to download `index.html`.
 3. On this page: **Add file → Upload files**, drag in both files, then **Commit changes**.
 
 The names must match exactly. If the browser saved `index (1).html`, rename it to `index.html`.

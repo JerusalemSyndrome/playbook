@@ -2389,6 +2389,9 @@ function renderSaved() {
   $("shSaved").classList.toggle("warn", !!old);
 }
 $("shSave").onclick = () => {
+  // list what goes online: a browser without the team's plays would overwrite the page with its own
+  const n = book.plays.length;
+  if (!confirm(`This file will contain ${n === 1 ? "only this 1 play" : `these ${n} plays`}:\n\n${book.plays.map(p => "• " + p.name).join("\n")}\n\nUploading it replaces everything on your page. If a play is missing, press Cancel and Import playbook_TEAM.json first.`)) return;
   if (!saveViewerFile("index.html")) return;
   try { localStorage.setItem(SITE_KEY, playsMark()); } catch (e) {}
   renderSaved();
