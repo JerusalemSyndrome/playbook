@@ -2,7 +2,7 @@
 
 Our ultimate frisbee plays, animated step by step.
 
-**▶ Watch the plays: https://USERNAME.github.io/playbook/**
+**▶ Watch the plays: https://jerusalemsyndrome.github.io/playbook/**
 
 The link works on any phone or computer, with no account or app. Pick a play from the menu,
 then press **Play** or tap through the steps. **Play info** shows the aims and each player's
