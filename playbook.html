@@ -227,6 +227,9 @@ select.formation:hover{border-color:#c3c8cf}
 .field-choice label:has(input:checked){border-color:var(--accent);background:var(--accent-soft)}
 dialog .hint{font-size:12px;color:var(--muted);margin:0 0 14px}
 dialog .actions{display:flex;justify-content:flex-end;gap:8px}
+#importDlg{width:420px;max-width:calc(100vw - 24px)}
+#importDlg p{margin:0 0 10px;overflow-wrap:anywhere}
+#importDlg .hint{margin-bottom:16px;white-space:pre-line}
 #shareDlg{width:440px;max-width:calc(100vw - 24px)}
 #shareDlg .field-choice label{min-width:0;overflow-wrap:anywhere}
 #shareDlg .field-choice label.wide{grid-column:1/-1}
@@ -254,7 +257,7 @@ dialog .actions{display:flex;justify-content:flex-end;gap:8px}
     <button id="btnDupPlay">Duplicate</button>
     <button id="btnDelPlay">Delete</button>
     <button id="btnExport" title="Download the whole playbook as a .json file">Export</button>
-    <button id="btnImport" title="Add plays from a .json file">Import</button>
+    <button id="btnImport" title="Load plays from a .json file: add them to yours, or replace all of yours">Import</button>
     <button class="full" id="btnShare" title="Copy a link that opens this play (or all plays) on any phone">🔗 Share link</button>
     <button class="full" id="btnExportPhone" title="Save a read-only copy of all plays, laid out for phones (playbook-viewer.html)">📱 Export for phone</button>
     <input type="file" id="fileImport" accept=".json,application/json" hidden>
@@ -482,6 +485,19 @@ dialog .actions{display:flex;justify-content:flex-end;gap:8px}
     <div class="actions">
       <button value="cancel" formnovalidate>Cancel</button>
       <button value="ok" class="primary">Create</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="importDlg">
+  <form method="dialog">
+    <h3>Import plays</h3>
+    <p id="imFile"></p>
+    <p class="hint" id="imWarn"></p>
+    <div class="actions">
+      <button value="cancel">Cancel</button>
+      <button value="replace">Replace all plays</button>
+      <button value="add" class="primary" autofocus>Add to my plays</button>
     </div>
   </form>
 </dialog>
@@ -2256,12 +2272,32 @@ $("fileImport").onchange = async e => {
     const data = JSON.parse(await f.text());
     const plays = Array.isArray(data) ? data : data.plays;
     if (!Array.isArray(plays) || !plays.length) throw new Error("no plays found");
-    const added = plays.map(normalizePlay);
-    book.plays.push(...added);
-    selectPlay(added[0].id);
-    alert(`Imported ${added.length} play${added.length > 1 ? "s" : ""}.`);
+    askImport(plays.map(normalizePlay), f.name);
   } catch (err) { alert("Couldn't import that file: " + err.message); }
 };
+
+// import window: add the file's plays, or replace all plays (e.g. when switching computers)
+let importing = null;
+function askImport(plays, fileName) {
+  importing = plays;
+  const n = plays.length, m = book.plays.length, names = new Set(plays.map(p => p.name));
+  const gone = book.plays.filter(p => !names.has(p.name)).map(p => p.name);
+  $("imFile").textContent = `${fileName} has ${n} play${n > 1 ? "s" : ""}.`;
+  $("imWarn").textContent = `Replace deletes the ${m} play${m > 1 ? "s" : ""} now in this browser, with any changes you made to them. This can't be undone, so Export first if unsure.`
+    + (gone.length ? `\nNot in the file, would be lost: ${gone.join(", ")}.` : "");
+  $("importDlg").showModal();
+}
+// acts on the button press (submit), not on "close": browsers can report "close" late
+$("importDlg").addEventListener("submit", e => {
+  const plays = importing, how = e.submitter ? e.submitter.value : "";
+  importing = null;
+  if (!plays || how !== "add" && how !== "replace") return;
+  if (how === "replace") {
+    for (const id in hist) delete hist[id];
+    book.plays = plays; book.filter = "";
+  } else book.plays.push(...plays);
+  selectPlay(plays[0].id);
+});
 
 $("playName").addEventListener("input", e => { play().name = e.target.value || "Untitled play"; save(); renderSidebar(); });
 $("playName").addEventListener("keydown", e => { if (e.key === "Enter") e.target.blur(); });
@@ -2669,7 +2705,7 @@ $("btnStepRight").onclick = () => moveStep(1);
 $("notes").addEventListener("input", e => { snapOnce(e.target); steps()[curStep()].note = e.target.value; save(); renderTimeline(); });
 
 document.addEventListener("keydown", e => {
-  if ($("shareDlg").open) return;   // keys belong to the share window
+  if ($("shareDlg").open || $("importDlg").open) return;   // keys belong to the open window
   const tag = (e.target.tagName || "").toLowerCase();
   if (tag === "input" && e.target.type !== "checkbox" && e.target.type !== "range" || tag === "textarea" || tag === "select") return;
   const mod = e.ctrlKey || e.metaKey;
