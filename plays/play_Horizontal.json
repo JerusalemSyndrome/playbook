@@ -1,0 +1,1000 @@
+{
+ "app": "ultimate-playbook",
+ "version": 1,
+ "exported": "2026-12-31T08:52:30.160Z",
+ "plays": [
+  {
+   "name": "Horizontal",
+   "label": "Offense",
+   "field": "full",
+   "showDefense": true,
+   "momentum": true,
+   "nOff": 7,
+   "nDef": 7,
+   "info": {
+    "aims": [
+     ""
+    ],
+    "players": {}
+   },
+   "steps": [
+    {
+     "pos": {
+      "D1": {
+       "x": 26.6,
+       "y": 21.6
+      },
+      "D2": {
+       "x": 25.1,
+       "y": 8.2
+      },
+      "D3": {
+       "x": 25.1,
+       "y": 28.2
+      },
+      "D4": {
+       "x": 45.38,
+       "y": 4.3
+      },
+      "D5": {
+       "x": 42.91,
+       "y": 13.69
+      },
+      "D6": {
+       "x": 43.8,
+       "y": 22.8
+      },
+      "D7": {
+       "x": 43.3,
+       "y": 32.99
+      },
+      "O1": {
+       "x": 25,
+       "y": 20
+      },
+      "O2": {
+       "x": 23.9,
+       "y": 10
+      },
+      "O3": {
+       "x": 24.29,
+       "y": 30
+      },
+      "O4": {
+       "x": 44.57,
+       "y": 1.75
+      },
+      "O5": {
+       "x": 44.67,
+       "y": 15
+      },
+      "O6": {
+       "x": 44.28,
+       "y": 25
+      },
+      "O7": {
+       "x": 44.38,
+       "y": 35.49
+      },
+      "disc": {
+       "x": 25.95,
+       "y": 19.05
+      }
+     },
+     "arrows": [],
+     "routes": {},
+     "areas": [
+      {
+       "type": "active",
+       "pts": [
+        {
+         "x": 39.86,
+         "y": 5.63,
+         "sharp": true
+        },
+        {
+         "x": 30.85,
+         "y": 6.22,
+         "sharp": true
+        },
+        {
+         "x": 30.66,
+         "y": 33.64,
+         "sharp": true
+        },
+        {
+         "x": 40.35,
+         "y": 34.23,
+         "sharp": true
+        }
+       ],
+       "label": "Under Space"
+      },
+      {
+       "type": "active",
+       "pts": [
+        {
+         "x": 50.15,
+         "y": 5.24,
+         "sharp": true
+        },
+        {
+         "x": 106.16,
+         "y": 3.06,
+         "sharp": true
+        },
+        {
+         "x": 106.46,
+         "y": 37,
+         "sharp": true
+        },
+        {
+         "x": 50.35,
+         "y": 37.2,
+         "sharp": true
+        }
+       ],
+       "label": "Deep Space"
+      }
+     ],
+     "note": "General Idea:\n\nIn horizontal formation we create space between the cutters and the handlers (disc), and a lot of space towards the endzone.\n\nThis large deep space allows for effective deep throws into space, which can work even with mid-range hucks and dont require full field throwing ability.\n\nUse the under space for short gains which can lead to flow continuation, give&go's with cutters or dump back to a handler who can get an advantageous power position. \n\n\nStart by clearing space!\n\nThe rule is: the FIRST cutter in the open side clears! The first cutter in the BREAK side makes a cut!\nClear all the way to the break side, to the end of the stack.\n\nDepending on the location of the disc on the field, we will have 2,3 or 4 ACTIVE cutters. the rest are not part of the clear/cut cycle",
+     "pnotes": {}
+    },
+    {
+     "pos": {
+      "D1": {
+       "x": 26.6,
+       "y": 21.6
+      },
+      "D2": {
+       "x": 25.1,
+       "y": 8.2
+      },
+      "D3": {
+       "x": 25.1,
+       "y": 28.2
+      },
+      "D4": {
+       "x": 45.38,
+       "y": 4.3
+      },
+      "D5": {
+       "x": 42.91,
+       "y": 13.69
+      },
+      "D6": {
+       "x": 43.8,
+       "y": 22.8
+      },
+      "D7": {
+       "x": 43.3,
+       "y": 32.99
+      },
+      "O1": {
+       "x": 25,
+       "y": 20
+      },
+      "O2": {
+       "x": 23.9,
+       "y": 10
+      },
+      "O3": {
+       "x": 24.29,
+       "y": 30
+      },
+      "O4": {
+       "x": 44.57,
+       "y": 1.75
+      },
+      "O5": {
+       "x": 44.67,
+       "y": 15
+      },
+      "O6": {
+       "x": 44.28,
+       "y": 25
+      },
+      "O7": {
+       "x": 44.38,
+       "y": 35.49
+      },
+      "disc": {
+       "x": 25.95,
+       "y": 19.05
+      }
+     },
+     "arrows": [
+      {
+       "type": "cut",
+       "from": {
+        "x": 44.04,
+        "y": 16.19
+       },
+       "to": {
+        "x": 35.11,
+        "y": 33.04
+       },
+       "pts": []
+      }
+     ],
+     "routes": {},
+     "areas": [
+      {
+       "type": "active",
+       "pts": [
+        {
+         "x": 30.95,
+         "y": 19.19,
+         "sharp": true
+        },
+        {
+         "x": 60.34,
+         "y": 19.39,
+         "sharp": true
+        },
+        {
+         "x": 59.65,
+         "y": 1.57,
+         "sharp": true
+        },
+        {
+         "x": 31.74,
+         "y": 3.65,
+         "sharp": true
+        }
+       ],
+       "label": "Open side"
+      },
+      {
+       "type": "inactive",
+       "pts": [
+        {
+         "x": 59.75,
+         "y": 22.26,
+         "sharp": true
+        },
+        {
+         "x": 31.74,
+         "y": 22.85,
+         "sharp": true
+        },
+        {
+         "x": 32.83,
+         "y": 37.1,
+         "sharp": true
+        },
+        {
+         "x": 60.54,
+         "y": 37.3,
+         "sharp": true
+        }
+       ],
+       "label": "Break side"
+      }
+     ],
+     "note": "Disc in the middle - 3 active cutters.\n\ncutter #4 stays on the sideline and pulls his defender.\ncutter #5 is the first in the open side, so he clears.\ncutter #6 is the first in the breakside - makes the first cut.\ncutter #7 fills in and makes the next cut.",
+     "pnotes": {}
+    },
+    {
+     "pos": {
+      "D1": {
+       "x": 26.6,
+       "y": 21.6
+      },
+      "D2": {
+       "x": 25.1,
+       "y": 8.2
+      },
+      "D3": {
+       "x": 25.1,
+       "y": 28.2
+      },
+      "D4": {
+       "x": 45.38,
+       "y": 4.3
+      },
+      "D5": {
+       "x": 33.71,
+       "y": 31.8
+      },
+      "D6": {
+       "x": 43.8,
+       "y": 22.8
+      },
+      "D7": {
+       "x": 43.3,
+       "y": 32.99
+      },
+      "O1": {
+       "x": 25,
+       "y": 20
+      },
+      "O2": {
+       "x": 23.9,
+       "y": 10
+      },
+      "O3": {
+       "x": 24.29,
+       "y": 30
+      },
+      "O4": {
+       "x": 44.57,
+       "y": 1.75
+      },
+      "O5": {
+       "x": 34.98,
+       "y": 34.6
+      },
+      "O6": {
+       "x": 44.28,
+       "y": 25
+      },
+      "O7": {
+       "x": 44.38,
+       "y": 35.49
+      },
+      "disc": {
+       "x": 25.95,
+       "y": 19.05
+      }
+     },
+     "arrows": [
+      {
+       "type": "cut",
+       "from": {
+        "x": 45.48,
+        "y": 24.39
+       },
+       "to": {
+        "x": 41.05,
+        "y": 17.31
+       },
+       "pts": [
+        {
+         "x": 53.71,
+         "y": 22.26,
+         "sharp": false
+        },
+        {
+         "x": 47.48,
+         "y": 19.49,
+         "sharp": false
+        }
+       ]
+      },
+      {
+       "type": "cut",
+       "from": {
+        "x": 43.47,
+        "y": 23.92
+       },
+       "to": {
+        "x": 70.24,
+        "y": 21.66
+       },
+       "pts": [
+        {
+         "x": 41.15,
+         "y": 21.96,
+         "sharp": false
+        },
+        {
+         "x": 42.73,
+         "y": 19.98,
+         "sharp": false
+        }
+       ]
+      },
+      {
+       "type": "cut",
+       "from": {
+        "x": 44.42,
+        "y": 34.14
+       },
+       "to": {
+        "x": 44.61,
+        "y": 28.19
+       },
+       "pts": []
+      },
+      {
+       "type": "cut",
+       "from": {
+        "x": 36.25,
+        "y": 35.06
+       },
+       "to": {
+        "x": 42.88,
+        "y": 35.41
+       },
+       "pts": []
+      }
+     ],
+     "routes": {},
+     "areas": [
+      {
+       "type": "active",
+       "pts": [
+        {
+         "x": 30.95,
+         "y": 19.19,
+         "sharp": true
+        },
+        {
+         "x": 60.34,
+         "y": 19.39,
+         "sharp": true
+        },
+        {
+         "x": 59.65,
+         "y": 1.57,
+         "sharp": true
+        },
+        {
+         "x": 31.74,
+         "y": 3.65,
+         "sharp": true
+        }
+       ],
+       "label": "Open side"
+      },
+      {
+       "type": "inactive",
+       "pts": [
+        {
+         "x": 59.75,
+         "y": 22.26,
+         "sharp": true
+        },
+        {
+         "x": 31.74,
+         "y": 22.85,
+         "sharp": true
+        },
+        {
+         "x": 32.83,
+         "y": 37.1,
+         "sharp": true
+        },
+        {
+         "x": 60.54,
+         "y": 37.3,
+         "sharp": true
+        }
+       ],
+       "label": "Break side"
+      }
+     ],
+     "note": "The clear cut looks for the throw, and makes sure his defender comes with him, and doesn't poach.\n\nAfter the space is cleared - cutter #6 makes a cut. cutter #7 fills in to set up the next cut.\n",
+     "pnotes": {}
+    },
+    {
+     "pos": {
+      "D1": {
+       "x": 26.6,
+       "y": 21.6
+      },
+      "D2": {
+       "x": 25.1,
+       "y": 8.2
+      },
+      "D3": {
+       "x": 25.1,
+       "y": 28.2
+      },
+      "D4": {
+       "x": 47.26,
+       "y": 3.61
+      },
+      "D5": {
+       "x": 43.01,
+       "y": 34.47
+      },
+      "D6": {
+       "x": 41.62,
+       "y": 15.69
+      },
+      "D7": {
+       "x": 43.4,
+       "y": 26.16
+      },
+      "O1": {
+       "x": 25,
+       "y": 20
+      },
+      "O2": {
+       "x": 23.9,
+       "y": 10
+      },
+      "O3": {
+       "x": 24.29,
+       "y": 30
+      },
+      "O4": {
+       "x": 47.84,
+       "y": 1.55
+      },
+      "O5": {
+       "x": 44.58,
+       "y": 36.78
+      },
+      "O6": {
+       "x": 40.22,
+       "y": 13.22
+      },
+      "O7": {
+       "x": 44.48,
+       "y": 26.68
+      },
+      "disc": {
+       "x": 38.91,
+       "y": 12.42
+      }
+     },
+     "arrows": [
+      {
+       "type": "throw",
+       "from": {
+        "x": 26.3,
+        "y": 19.62
+       },
+       "to": {
+        "x": 38.38,
+        "y": 13.25
+       },
+       "pts": [
+        {
+         "x": 30.66,
+         "y": 16.12,
+         "sharp": false
+        }
+       ]
+      }
+     ],
+     "routes": {
+      "D6": {
+       "pts": [
+        {
+         "x": 52.43,
+         "y": 21.46,
+         "sharp": false
+        }
+       ],
+       "start": 0,
+       "end": 1
+      },
+      "O6": {
+       "pts": [
+        {
+         "x": 50.74,
+         "y": 23.15,
+         "sharp": false
+        },
+        {
+         "x": 46.39,
+         "y": 17.7,
+         "sharp": false
+        }
+       ],
+       "start": 0,
+       "end": 0.85
+      },
+      "disc": {
+       "pts": [
+        {
+         "x": 31.15,
+         "y": 15.13,
+         "sharp": false
+        }
+       ],
+       "start": 0.4,
+       "end": 1
+      }
+     },
+     "areas": [
+      {
+       "type": "active",
+       "pts": [
+        {
+         "x": 30.95,
+         "y": 19.19,
+         "sharp": true
+        },
+        {
+         "x": 60.34,
+         "y": 19.39,
+         "sharp": true
+        },
+        {
+         "x": 59.65,
+         "y": 1.57,
+         "sharp": true
+        },
+        {
+         "x": 31.74,
+         "y": 3.65,
+         "sharp": true
+        }
+       ],
+       "label": "Open side"
+      },
+      {
+       "type": "inactive",
+       "pts": [
+        {
+         "x": 59.75,
+         "y": 22.26,
+         "sharp": true
+        },
+        {
+         "x": 31.74,
+         "y": 22.85,
+         "sharp": true
+        },
+        {
+         "x": 32.83,
+         "y": 37.1,
+         "sharp": true
+        },
+        {
+         "x": 60.54,
+         "y": 37.3,
+         "sharp": true
+        }
+       ],
+       "label": "Break side"
+      }
+     ],
+     "note": "",
+     "pnotes": {}
+    },
+    {
+     "pos": {
+      "D1": {
+       "x": 26.6,
+       "y": 21.6
+      },
+      "D2": {
+       "x": 25.1,
+       "y": 8.2
+      },
+      "D3": {
+       "x": 25.1,
+       "y": 28.2
+      },
+      "D4": {
+       "x": 47.26,
+       "y": 3.61
+      },
+      "D5": {
+       "x": 43.01,
+       "y": 34.47
+      },
+      "D6": {
+       "x": 41.62,
+       "y": 15.69
+      },
+      "D7": {
+       "x": 43.4,
+       "y": 26.16
+      },
+      "O1": {
+       "x": 25,
+       "y": 20
+      },
+      "O2": {
+       "x": 23.9,
+       "y": 10
+      },
+      "O3": {
+       "x": 24.29,
+       "y": 30
+      },
+      "O4": {
+       "x": 47.84,
+       "y": 1.55
+      },
+      "O5": {
+       "x": 44.58,
+       "y": 36.78
+      },
+      "O6": {
+       "x": 40.22,
+       "y": 13.22
+      },
+      "O7": {
+       "x": 44.48,
+       "y": 26.68
+      },
+      "disc": {
+       "x": 38.91,
+       "y": 12.42
+      }
+     },
+     "arrows": [
+      {
+       "type": "cut",
+       "from": {
+        "x": 47.65,
+        "y": 2.89
+       },
+       "to": {
+        "x": 60.54,
+        "y": 37.66
+       },
+       "pts": [
+        {
+         "x": 46.39,
+         "y": 32.72,
+         "sharp": true
+        }
+       ]
+      },
+      {
+       "type": "cut",
+       "from": {
+        "x": 45.76,
+        "y": 26.24
+       },
+       "to": {
+        "x": 60.94,
+        "y": 21.07
+       },
+       "pts": []
+      },
+      {
+       "type": "cut",
+       "from": {
+        "x": 45.86,
+        "y": 36.35
+       },
+       "to": {
+        "x": 60.84,
+        "y": 31.36
+       },
+       "pts": []
+      },
+      {
+       "type": "cut",
+       "from": {
+        "x": 25.05,
+        "y": 9.29
+       },
+       "to": {
+        "x": 34.91,
+        "y": 3.16
+       },
+       "pts": []
+      },
+      {
+       "type": "cut",
+       "from": {
+        "x": 26.31,
+        "y": 20.31
+       },
+       "to": {
+        "x": 39.17,
+        "y": 24.93
+       },
+       "pts": []
+      },
+      {
+       "type": "cut",
+       "from": {
+        "x": 25.55,
+        "y": 30.48
+       },
+       "to": {
+        "x": 39.07,
+        "y": 35.62
+       },
+       "pts": []
+      }
+     ],
+     "routes": {},
+     "areas": [
+      {
+       "type": "active",
+       "pts": [
+        {
+         "x": 46.49,
+         "y": 13.94,
+         "sharp": true
+        },
+        {
+         "x": 74.2,
+         "y": 14.14,
+         "sharp": true
+        },
+        {
+         "x": 72.32,
+         "y": 1.28,
+         "sharp": true
+        },
+        {
+         "x": 46.88,
+         "y": 1.67,
+         "sharp": true
+        }
+       ],
+       "label": "Open side"
+      },
+      {
+       "type": "inactive",
+       "pts": [
+        {
+         "x": 74.2,
+         "y": 17.81,
+         "sharp": true
+        },
+        {
+         "x": 46.19,
+         "y": 18.4,
+         "sharp": true
+        },
+        {
+         "x": 46.49,
+         "y": 37.4,
+         "sharp": true
+        },
+        {
+         "x": 74.79,
+         "y": 37.79,
+         "sharp": true
+        }
+       ],
+       "label": "Break side"
+      }
+     ],
+     "note": "whenever the disc moves - we reposition the stack according to the new position.\nFirst cutter in the open clears.\nstack moves up.\n\nThis repositioning should happen as fast as possible, ideally the moment the disc is thrown - before it is caught.",
+     "pnotes": {}
+    },
+    {
+     "pos": {
+      "D1": {
+       "x": 40.85,
+       "y": 23.78
+      },
+      "D2": {
+       "x": 35.89,
+       "y": 5.23
+      },
+      "D3": {
+       "x": 40.64,
+       "y": 33.54
+      },
+      "D4": {
+       "x": 58.84,
+       "y": 36.07
+      },
+      "D5": {
+       "x": 59.54,
+       "y": 30.81
+      },
+      "D6": {
+       "x": 41.62,
+       "y": 15.69
+      },
+      "D7": {
+       "x": 58.14,
+       "y": 19.43
+      },
+      "O1": {
+       "x": 39.35,
+       "y": 25.44
+      },
+      "O2": {
+       "x": 33.89,
+       "y": 3.96
+      },
+      "O3": {
+       "x": 39.03,
+       "y": 35.44
+      },
+      "O4": {
+       "x": 59.81,
+       "y": 38.07
+      },
+      "O5": {
+       "x": 60.22,
+       "y": 32.03
+      },
+      "O6": {
+       "x": 40.22,
+       "y": 13.22
+      },
+      "O7": {
+       "x": 59.82,
+       "y": 20.45
+      },
+      "disc": {
+       "x": 38.91,
+       "y": 12.42
+      }
+     },
+     "arrows": [],
+     "routes": {
+      "D4": {
+       "pts": [
+        {
+         "x": 46.49,
+         "y": 28.95,
+         "sharp": false
+        }
+       ],
+       "start": 0,
+       "end": 1
+      },
+      "O4": {
+       "pts": [
+        {
+         "x": 46.39,
+         "y": 30.84,
+         "sharp": true
+        }
+       ],
+       "start": 0,
+       "end": 1
+      }
+     },
+     "areas": [
+      {
+       "type": "active",
+       "pts": [
+        {
+         "x": 46.49,
+         "y": 13.94,
+         "sharp": true
+        },
+        {
+         "x": 74.2,
+         "y": 14.14,
+         "sharp": true
+        },
+        {
+         "x": 72.32,
+         "y": 1.28,
+         "sharp": true
+        },
+        {
+         "x": 46.88,
+         "y": 1.67,
+         "sharp": true
+        }
+       ],
+       "label": "Open side"
+      },
+      {
+       "type": "inactive",
+       "pts": [
+        {
+         "x": 74.2,
+         "y": 17.81,
+         "sharp": true
+        },
+        {
+         "x": 46.19,
+         "y": 18.4,
+         "sharp": true
+        },
+        {
+         "x": 46.49,
+         "y": 37.4,
+         "sharp": true
+        },
+        {
+         "x": 74.79,
+         "y": 37.79,
+         "sharp": true
+        }
+       ],
+       "label": "Break side"
+      }
+     ],
+     "note": "",
+     "pnotes": {}
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,519 @@
+{
+ "app": "ultimate-playbook",
+ "version": 1,
+ "exported": "2026-12-31T08:51:49.279Z",
+ "plays": [
+  {
+   "name": "Vertical Stack - Red",
+   "label": "Offense",
+   "field": "full",
+   "showDefense": true,
+   "momentum": true,
+   "nOff": 7,
+   "nDef": 7,
+   "info": {
+    "aims": [
+     ""
+    ],
+    "players": {}
+   },
+   "steps": [
+    {
+     "pos": {
+      "D1": {
+       "x": 26.6,
+       "y": 21.6
+      },
+      "D2": {
+       "x": 22.31,
+       "y": 12.59
+      },
+      "D3": {
+       "x": 32.92,
+       "y": 18.89
+      },
+      "D4": {
+       "x": 36.52,
+       "y": 18
+      },
+      "D5": {
+       "x": 40.62,
+       "y": 18
+      },
+      "D6": {
+       "x": 44.62,
+       "y": 18
+      },
+      "D7": {
+       "x": 50.1,
+       "y": 17.91
+      },
+      "O1": {
+       "x": 25,
+       "y": 20
+      },
+      "O2": {
+       "x": 19.23,
+       "y": 13.89
+      },
+      "O3": {
+       "x": 33.59,
+       "y": 20.3
+      },
+      "O4": {
+       "x": 37,
+       "y": 20.2
+      },
+      "O5": {
+       "x": 41,
+       "y": 20.2
+      },
+      "O6": {
+       "x": 45,
+       "y": 20
+      },
+      "O7": {
+       "x": 49,
+       "y": 20
+      },
+      "disc": {
+       "x": 25.95,
+       "y": 19.05
+      }
+     },
+     "arrows": [],
+     "routes": {},
+     "areas": [],
+     "note": "Calling Red - Adom!!\n\nCutters start by running deep and creating space for handlers to move the disc, and after a few seconds the cutters come back to a horizontal stack formation and use the space they created!\n\nFirst in the stack (#3) becomes a third handler, unless we agreed on someone else.",
+     "pnotes": {}
+    },
+    {
+     "pos": {
+      "D1": {
+       "x": 26.6,
+       "y": 21.6
+      },
+      "D2": {
+       "x": 22.31,
+       "y": 12.59
+      },
+      "D3": {
+       "x": 32.92,
+       "y": 18.89
+      },
+      "D4": {
+       "x": 36.52,
+       "y": 18
+      },
+      "D5": {
+       "x": 40.62,
+       "y": 18
+      },
+      "D6": {
+       "x": 44.62,
+       "y": 18
+      },
+      "D7": {
+       "x": 50.1,
+       "y": 17.91
+      },
+      "O1": {
+       "x": 25,
+       "y": 20
+      },
+      "O2": {
+       "x": 19.23,
+       "y": 13.89
+      },
+      "O3": {
+       "x": 33.59,
+       "y": 20.3
+      },
+      "O4": {
+       "x": 37,
+       "y": 20.2
+      },
+      "O5": {
+       "x": 41,
+       "y": 20.2
+      },
+      "O6": {
+       "x": 45,
+       "y": 20
+      },
+      "O7": {
+       "x": 49,
+       "y": 20
+      },
+      "disc": {
+       "x": 25.95,
+       "y": 19.05
+      }
+     },
+     "arrows": [
+      {
+       "type": "cut",
+       "from": {
+        "x": 32.68,
+        "y": 21.3
+       },
+       "to": {
+        "x": 24.42,
+        "y": 30.37
+       },
+       "pts": []
+      },
+      {
+       "type": "cut",
+       "from": {
+        "x": 50.26,
+        "y": 20.48
+       },
+       "to": {
+        "x": 86.47,
+        "y": 35.52
+       },
+       "pts": []
+      },
+      {
+       "type": "cut",
+       "from": {
+        "x": 46.3,
+        "y": 19.62
+       },
+       "to": {
+        "x": 81.32,
+        "y": 7.71
+       },
+       "pts": []
+      },
+      {
+       "type": "cut",
+       "from": {
+        "x": 42.33,
+        "y": 20.42
+       },
+       "to": {
+        "x": 79.64,
+        "y": 23.05
+       },
+       "pts": []
+      },
+      {
+       "type": "cut",
+       "from": {
+        "x": 38.35,
+        "y": 20.08
+       },
+       "to": {
+        "x": 78.45,
+        "y": 14.83
+       },
+       "pts": []
+      }
+     ],
+     "routes": {},
+     "areas": [],
+     "note": "cutters #7,#6 run deep and towards the sides.\ncutters #4,#5 run deep (one a little to the left and the other a little to the right).\n\ncutter #3 becomes a third handler.",
+     "pnotes": {}
+    },
+    {
+     "pos": {
+      "D1": {
+       "x": 26.6,
+       "y": 21.6
+      },
+      "D2": {
+       "x": 22.31,
+       "y": 12.59
+      },
+      "D3": {
+       "x": 26.29,
+       "y": 28.69
+      },
+      "D4": {
+       "x": 75.71,
+       "y": 13.35
+      },
+      "D5": {
+       "x": 75.45,
+       "y": 19.98
+      },
+      "D6": {
+       "x": 75.99,
+       "y": 8.4
+      },
+      "D7": {
+       "x": 82.06,
+       "y": 30.97
+      },
+      "O1": {
+       "x": 25,
+       "y": 20
+      },
+      "O2": {
+       "x": 19.23,
+       "y": 13.89
+      },
+      "O3": {
+       "x": 24.89,
+       "y": 30.89
+      },
+      "O4": {
+       "x": 77.97,
+       "y": 15.05
+      },
+      "O5": {
+       "x": 79.4,
+       "y": 22.67
+      },
+      "O6": {
+       "x": 81.61,
+       "y": 7.53
+      },
+      "O7": {
+       "x": 86.8,
+       "y": 35.64
+      },
+      "disc": {
+       "x": 25.95,
+       "y": 19.05
+      }
+     },
+     "arrows": [],
+     "routes": {
+      "D3": {
+       "pts": [],
+       "start": 0.25,
+       "end": 1
+      },
+      "D4": {
+       "pts": [],
+       "start": 0.25,
+       "end": 1
+      },
+      "D5": {
+       "pts": [],
+       "start": 0.25,
+       "end": 1
+      },
+      "D6": {
+       "pts": [],
+       "start": 0.25,
+       "end": 1
+      },
+      "D7": {
+       "pts": [],
+       "start": 0.25,
+       "end": 1
+      }
+     },
+     "areas": [],
+     "note": "",
+     "pnotes": {}
+    },
+    {
+     "pos": {
+      "D1": {
+       "x": 26.6,
+       "y": 21.6
+      },
+      "D2": {
+       "x": 22.31,
+       "y": 12.59
+      },
+      "D3": {
+       "x": 26.29,
+       "y": 28.69
+      },
+      "D4": {
+       "x": 75.71,
+       "y": 13.35
+      },
+      "D5": {
+       "x": 75.45,
+       "y": 19.98
+      },
+      "D6": {
+       "x": 75.99,
+       "y": 8.4
+      },
+      "D7": {
+       "x": 82.06,
+       "y": 30.97
+      },
+      "O1": {
+       "x": 25,
+       "y": 20
+      },
+      "O2": {
+       "x": 19.23,
+       "y": 13.89
+      },
+      "O3": {
+       "x": 24.89,
+       "y": 30.89
+      },
+      "O4": {
+       "x": 77.97,
+       "y": 15.05
+      },
+      "O5": {
+       "x": 79.4,
+       "y": 22.67
+      },
+      "O6": {
+       "x": 81.61,
+       "y": 7.53
+      },
+      "O7": {
+       "x": 86.8,
+       "y": 35.64
+      },
+      "disc": {
+       "x": 25.95,
+       "y": 19.05
+      }
+     },
+     "arrows": [],
+     "routes": {},
+     "areas": [
+      {
+       "type": "active",
+       "pts": [
+        {
+         "x": 9.08,
+         "y": 5.33,
+         "sharp": true
+        },
+        {
+         "x": 8.39,
+         "y": 36.6,
+         "sharp": true
+        },
+        {
+         "x": 50.55,
+         "y": 36.11,
+         "sharp": true
+        },
+        {
+         "x": 50.15,
+         "y": 4.84,
+         "sharp": true
+        }
+       ],
+       "label": ""
+      }
+     ],
+     "note": "Handlers - use the space to move the disc until we set into horizontal stack.\n\nBy default, #6 and #7 will take the wing positions, and #4,#5 will take the popper positions.\nRemember this is our regular horizontal - so positions change when we clear all the way to the back of the stack.",
+     "pnotes": {}
+    },
+    {
+     "pos": {
+      "D1": {
+       "x": 26.6,
+       "y": 21.6
+      },
+      "D2": {
+       "x": 22.31,
+       "y": 12.59
+      },
+      "D3": {
+       "x": 26.29,
+       "y": 28.69
+      },
+      "D4": {
+       "x": 57.2,
+       "y": 12.46
+      },
+      "D5": {
+       "x": 53.48,
+       "y": 23.05
+      },
+      "D6": {
+       "x": 53.72,
+       "y": 5.63
+      },
+      "D7": {
+       "x": 55.34,
+       "y": 31.96
+      },
+      "O1": {
+       "x": 25,
+       "y": 20
+      },
+      "O2": {
+       "x": 19.23,
+       "y": 13.89
+      },
+      "O3": {
+       "x": 24.89,
+       "y": 30.89
+      },
+      "O4": {
+       "x": 53.73,
+       "y": 13.37
+      },
+      "O5": {
+       "x": 53.57,
+       "y": 25.44
+      },
+      "O6": {
+       "x": 53.01,
+       "y": 2.19
+      },
+      "O7": {
+       "x": 53.35,
+       "y": 36.53
+      },
+      "disc": {
+       "x": 25.95,
+       "y": 19.05
+      }
+     },
+     "arrows": [
+      {
+       "type": "cut",
+       "from": {
+        "x": 76.62,
+        "y": 14.96
+       },
+       "to": {
+        "x": 53.81,
+        "y": 13.45
+       },
+       "pts": []
+      },
+      {
+       "type": "throw",
+       "from": {
+        "x": 26.31,
+        "y": 19.67
+       },
+       "to": {
+        "x": 50.45,
+        "y": 13.65
+       },
+       "pts": []
+      }
+     ],
+     "routes": {
+      "D4": {
+       "pts": [],
+       "start": 0.25,
+       "end": 1
+      },
+      "O4": {
+       "pts": [],
+       "start": 0,
+       "end": 0.4
+      }
+     },
+     "areas": [],
+     "note": "Set in a horizontal stack, in the appropriate distance from the disc.\n\nOne cutter can use the space we have to try to get a pass (depending on where the disc is, and how the defenders guard us).",
+     "pnotes": {}
+    }
+   ]
+  }
+ ]
+}
